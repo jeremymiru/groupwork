@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvDetailTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black" />
+
+        <TextView
+            android:id="@+id/tvDetailDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvDetailBudget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textStyle="italic" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- PROVIDER SECTION -->
+        <LinearLayout
+            android:id="@+id/layoutProviderSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Make a Price Offer (Providers)"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/etOfferPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Offer Price ($)"
+                android:inputType="numberDecimal"
+                android:autofillHints="price"
+                android:layout_marginTop="8dp" />
+
+            <EditText
+                android:id="@+id/etOfferNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Offer Note / Details"
+                android:autofillHints="note"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnSubmitOffer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Submit Offer"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <!-- RECOMMENDER SECTION -->
+        <LinearLayout
+            android:id="@+id/layoutRecommenderSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Recommend a Store (Recommenders)"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/etStoreName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Store Name (e.g. City Mall Shop)"
+                android:autofillHints="storeName"
+                android:layout_marginTop="8dp" />
+
+            <EditText
+                android:id="@+id/etStoreLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Store Location"
+                android:autofillHints="storeLocation"
+                android:layout_marginTop="8dp" />
+
+            <EditText
+                android:id="@+id/etPriceRange"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Estimated Price Range"
+                android:autofillHints="priceRange"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnSubmitRecommendation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Submit Recommendation"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <!-- BUYER / SUMMARY SECTION -->
+        <LinearLayout
+            android:id="@+id/layoutBuyerSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="visible"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/tvOffersCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Offers &amp; Recommendations Received:"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="--- Price Offers ---"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp" />
+
+            <LinearLayout
+                android:id="@+id/containerOffers"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="--- Store Recommendations ---"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp" />
+
+            <LinearLayout
+                android:id="@+id/containerRecommendations"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

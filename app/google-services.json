@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407290349565",
+    "project_id": "groupwork-fc488",
+    "storage_bucket": "groupwork-fc488.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407290349565:android:fc57f3fd903835cafabb94",
+        "android_client_info": {
+          "package_name": "com.example.groupwork"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiEMXD67eOG0R13FRF1ItZjPvTkMWa--I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
